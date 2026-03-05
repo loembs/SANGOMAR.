@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 30% 97%;
+    --foreground: 218 60% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 218 60% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 60% 10%;
+    --primary: 184 82% 29%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 218 60% 10%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 40 30% 92%;
+    --muted-foreground: 218 20% 46%;
+    --accent: 186 100% 45%;
+    --accent-foreground: 218 60% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 30% 88%;
+    --input: 214 30% 88%;
+    --ring: 184 82% 29%;
+    --radius: 0.5rem;
+
+    /* Custom tokens */
+    --navy: 218 60% 10%;
+    --teal: 184 82% 29%;
+    --sand: 38 42% 60%;
+    --sand-light: 40 40% 94%;
+    --aqua: 186 100% 45%;
+    --cream: 220 30% 97%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Wave animation */
+@keyframes wave-move {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-wave {
+  animation: wave-move 12s linear infinite;
+}
+
+/* Custom cursor */
+.custom-cursor {
+  cursor: none;
+}
+
+.cursor-dot {
+  width: 12px;
+  height: 12px;
+  background: hsl(var(--aqua));
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.15s ease;
+  mix-blend-mode: difference;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Loading screen */
+@keyframes logo-fade {
+  0% { opacity: 0; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.animate-logo-fade {
+  animation: logo-fade 1.5s ease-out forwards;
+}
+
+@keyframes loading-exit {
+  0% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+.animate-loading-exit {
+  animation: loading-exit 0.5s ease-out forwards;
+}
+
+/* Fish pattern background */
+.fish-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M30 15c-5 0-12 4-15 8 3 4 10 8 15 8 3 0 6-1 8-3l7 3-5-5c1-2 2-4 2-6s-1-2-2-3l5-5-7 3c-2-2-5-0-8 0z' fill='%230E7C86' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* Net texture divider */
+.net-divider {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath d='M0 20h40M20 0v40' stroke='%23C9A96E' stroke-width='0.5' opacity='0.2'/%3E%3C/svg%3E");
+  height: 20px;
+}
