@@ -122,7 +122,7 @@ const ContactSection = () => {
             </div>
             <button
               type="submit"
-              className="w-full py-4 bg-teal font-body font-semibold text-primary-foreground rounded-lg hover:bg-aqua transition-colors duration-300 text-sm tracking-wide"
+              className="w-full py-4 bg-teal font-body font-semibold text-primary-foreground rounded-lg hover:bg-navy transition-colors duration-300 text-sm tracking-wide"
             >
               Envoyer
             </button>

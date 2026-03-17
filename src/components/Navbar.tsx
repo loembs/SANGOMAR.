@@ -26,7 +26,7 @@ const Navbar = () => {
       }`}>
         <div className="container mx-auto flex items-center justify-between px-6">
           <a href="#accueil" className="font-display text-xl md:text-2xl font-bold text-secondary-foreground tracking-wider">
-            SANGOMAR<span className="text-aqua">.</span>
+            <img src="https://res.cloudinary.com/dlna2kuo1/image/upload/v1773743879/sangomar.logo-removebg-preview_zxjsmo.png" alt="logo" className="w-20 h-20" />
           </a>
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map(link => (

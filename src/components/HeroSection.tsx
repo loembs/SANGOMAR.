@@ -55,13 +55,13 @@ const HeroSection = () => {
         >
           <a
             href="#produits"
-            className="px-8 py-4 bg-teal font-body font-semibold text-primary-foreground rounded-lg hover:bg-aqua transition-colors duration-300 text-sm tracking-wide"
+            className="px-8 py-4 bg-teal font-body font-semibold text-primary-foreground rounded-lg hover:bg-navy transition-colors duration-300 text-sm tracking-wide"
           >
             Découvrir nos produits
           </a>
           <a
             href="#contact"
-            className="px-8 py-4 border border-secondary-foreground/30 font-body font-semibold text-secondary-foreground rounded-lg hover:border-aqua hover:text-aqua transition-colors duration-300 text-sm tracking-wide"
+            className="px-8 py-4 border border-secondary-foreground/30 font-body font-semibold text-aqua rounded-lg hover:bg-navy hover:border-navy hover:text-cream transition-colors duration-300 text-sm tracking-wide"
           >
             Nous contacter
           </a>

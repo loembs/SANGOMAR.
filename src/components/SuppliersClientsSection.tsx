@@ -83,7 +83,7 @@ const SuppliersClientsSection = () => {
             <div className="relative w-full max-w-3xl mx-auto">
               <iframe
                 title="Réseau d'approvisionnement national - carte"
-                src="https://www.google.com/maps/d/embed?mid=12MFCKnav8GHvZqQRafxZCG59eJN502o&ehbc=2E312F"
+                src="https://www.google.com/maps/d/embed?mid=12MFCKnav8GHvZqQRafxZCG59eJN502o&ehbc=2E312F&noprof=1"
                 style={{
                   width: "100%",
                   height: "480px",

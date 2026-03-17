@@ -27,6 +27,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
             transition={{ duration: 1.2, ease: "easeOut" }}
             className="text-center"
           >
+            <img src="https://res.cloudinary.com/dlna2kuo1/image/upload/v1773743879/sangomar.logo-removebg-preview_zxjsmo.png" alt="logo" className="w-20 h-20" />
             <h1 className="font-display text-4xl md:text-6xl font-bold text-secondary-foreground tracking-wide">
               SANGOMAR
             </h1>

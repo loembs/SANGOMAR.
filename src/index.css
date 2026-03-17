@@ -11,7 +11,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 218 60% 10%;
     --primary: 184 82% 29%;
-    --primary-foreground: 0 0% 98%;
+    --primary-foreground: 0 0% 100%; /* #ffffff */
     --secondary: 218 60% 10%;
     --secondary-foreground: 0 0% 98%;
     --muted: 40 30% 92%;
@@ -27,14 +27,14 @@
 
     /* Custom tokens */
     --navy: 218 60% 10%;
-    --teal: 184 82% 29%;
+    --teal: 201 97% 43%;      /* #0391da pour les boutons */
     --sand: 38 42% 60%;
     --sand-light: 40 40% 94%;
     --aqua: 186 100% 45%;
     --cream: 220 30% 97%;
 
-    --font-display: 'Playfair Display', serif;
-    --font-body: 'DM Sans', sans-serif;
+    --font-display: "Montserrat", sans-serif;
+    --font-body: "Montserrat", sans-serif;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
